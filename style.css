@@ -1,0 +1,117 @@
+:root {
+            --main-red: #DC052D;
+            --main-blue: #0066B2;
+            --accent-gray: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.8;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: linear-gradient(to bottom right, #f8f9fa, #e9ecef);
+        }
+
+        .header {
+            text-align: center;
+            background: var(--main-red);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 3rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        .tarih-cizelgesi {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .tarih-kart {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 5px solid var(--main-blue);
+            transition: transform 0.3s ease;
+        }
+
+        .tarih-kart:hover {
+            transform: translateY(-20px);
+        }
+
+        .kupa-galeri {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .kupa-kart {
+            background: white;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .spor-branslari {
+            columns: 2;
+            column-gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .donemler-timeline {
+            border-left: 3px solid var(--main-red);
+            padding-left: 2rem;
+            margin: 2rem 0;
+        }
+
+        .donem-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: rgba(220, 5, 45, 0.05);
+            border-radius: 8px;
+        }
+
+        .donem-item::before {
+            content: "";
+            position: absolute;
+            left: -2.35rem;
+            top: 1rem;
+            width: 15px;
+            height: 15px;
+            background: var(--main-red);
+            border-radius: 50%;
+        }
+
+        @media (max-width: 768px) {
+            .spor-branslari {
+                columns: 1;
+            }
+            
+            .tarih-cizelgesi {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .kultur-section {
+            background: var(--main-blue);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+        }
+        .logo {
+            width: 300px;
+            margin-right: 40px;
+        }
+        .Arena{
+            width: 400px;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+            margin-left: 40px;
+        }
